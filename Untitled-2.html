@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Guido Turbos</title>
+  <meta name="description" content="Reparación, venta y mantenimiento de turbos, bombas e inyectores" />
+  <style>
+    :root{--green:#0716e6;--dark:#111;--muted:#666}
+    *{box-sizing:border-box}
+    body{font-family:Inter,system-ui,Segoe UI,Roboto,"Helvetica Neue",Arial,sans-serif;margin:0;color:var(--dark);line-height:1.5}
+    a{color:inherit;text-decoration:none}
+    header{background:#fff;border-bottom:1px solid #eee}
+    .container{max-width:1100px;margin:0 auto;padding:20px}
+    .nav{display:flex;align-items:center;justify-content:space-between}
+    .brand{display:flex;align-items:center;gap:12px}
+    .brand img{
+      height:150px;  /* Alto aumentado */
+      width:150px;   /* Ancho aumentado */
+      object-fit:contain;
+      border-radius:12px;
+    }
+    nav ul{display:flex;gap:18px;list-style:none;margin:0;padding:0}
+    .btn-whatsapp{background:var(--green);color:#fff;padding:10px 14px;border-radius:8px;font-weight:600}
+
+    /* Hero */
+    .hero{display:flex;gap:30px;align-items:center;padding:60px 20px;background:linear-gradient(90deg, rgba(165,201,66,0.06), rgba(165,201,66,0.03));}
+    .hero .left{flex:1}
+    .hero h1{margin:0;font-size:36px}
+    .hero p{color:var(--muted);margin:14px 0;font-size:16px}
+    .hero .cta{display:flex;gap:12px;margin-top:18px}
+    .hero .cta a{padding:12px 18px;border-radius:8px;font-weight:600}
+    .hero .cta .primary{background:var(--green);color:#fff}
+    .hero .cta .secondary{border:1px solid #ddd}
+    .hero .right{width:380px}
+    .card{background:#fff;border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,0.06);padding:18px}
+
+    /* Services */
+    .services{padding:40px 20px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+    .service{background:#fff;padding:18px;border-radius:10px;border:1px solid #f0f0f0}
+    .service h3{margin:0 0 8px 0}
+    .service p{color:var(--muted);font-size:14px;margin:0}
+
+    /* About + contact */
+    .two-col{display:grid;grid-template-columns:1fr 360px;gap:24px;padding:40px 20px}
+    .partners{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+    .partners img{height:40px;opacity:0.95}
+
+    footer{background:#0b0b0b;color:#fff;padding:26px 20px}
+    footer .container{display:flex;justify-content:space-between;align-items:center}
+    .contact-list{list-style:none;padding:0;margin:0}
+    .contact-list li{margin-bottom:6px}
+
+    /* Responsive */
+    @media (max-width:880px){
+      .two-col{grid-template-columns:1fr}
+      .hero{flex-direction:column;align-items:flex-start}
+      .hero .right{width:100%}
+      .brand img{height:180px;width:190px;} /* Tamaño más razonable en móvil */
+    }
+  </style>
+  
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <img src="assets/image-removebg-preview.png" alt="Logo">
+        <div>
+          <strong>Guido turbos</strong>
+          <div style="font-size:13px;color:var(--muted)">Reparación · Venta · Mantenimiento</div>
+        </div>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#productos">Productos</a></li>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+      <div>
+        <a class="btn-whatsapp" href="https://api.whatsapp.com/send?phone=573103880330&text=Hola%20La%20guido%20del%20turbos" target="_blank">WhatsApp</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="container left">
+        <h1>Reparación, venta y mantenimiento de turbos, bombas e inyectores</h1>
+        <p>Servicio de scanner, balanceo, sandblasting y torno. 23 años de experiencia en Cali, Valle del Cauca.</p>
+        <div class="cta">
+          <a class="primary" href="#servicios">Ver servicios</a>
+          <a class="secondary" href="#contacto">Contáctanos</a>
+        </div>
+      </div>
+      <div class="container right">
+        <div class="card">
+          <h4>Contacto rápido</h4>
+          <p style="margin:6px 0;color:var(--muted)">CL 34 # 7-144 · Cali, Valle del Cauca</p>
+          <p style="margin:6px 0">+57 3103880330</p>
+          <div style="margin-top:12px"><a href="#contacto">Más información →</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="services container" id="servicios">
+      <h2>Nuestros servicios</h2>
+      <p style="color:var(--muted);margin-top:6px">Reparación, venta y mantenimiento con equipos de última generación y personal calificado.</p>
+      <div class="grid" style="margin-top:18px">
+        <article class="service">
+          <h3>Turboalimentadores</h3>
+          <p>Reparación, venta y mantenimiento. Balanceo y torno para turbinas.</p>
+        </article>
+        <article class="service">
+          <h3>Bombas e inyectores</h3>
+          <p>Bombas de inyección e inyectores para diversos sistemas (common rail, HEUI, etc.).</p>
+        </article>
+        <article class="service">
+          <h3>Servicio de scanner</h3>
+          <p>Diagnóstico y programación con scanner multimarcas y herramientas Turbo scope.</p>
+        </article>
+        <article class="service">
+          <h3>Banco de pruebas</h3>
+          <p>Bancos para pruebas de inyectores y bombas que cumplen especificaciones de marcas reconocidas.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="two-col container">
+      <div>
+        <h2>Sobre nosotros</h2>
+        <p style="color:var(--muted)">"Guido turbos. es una empresa colombiana creada para satisfacer la creciente demanda de servicios y repuestos en sistemas de inyección diésel y turboalimentadores. Contamos con 23 años de experiencia."</p>
+
+        <h3 style="margin-top:18px">Nuestros equipos</h3>
+        <ul>
+          <li>Scanner multimarcas (Fcar, Nexiq)</li>
+          <li>Turbo scope para actuadores</li>
+          <li>Banco de prueba common rail</li>
+          <li>Balanceadora dinámica de turbos</li>
+        </ul>
+
+      <aside class="card">
+        <h4 id="contacto">Contacto</h4>
+        <ul class="contact-list">
+          <li>CL 34 # 7-144, Cali, Valle del Cauca</li>
+          <li>310 388 0333</li>
+        </ul>
+        <div style="margin-top:12px">
+          <a href="https://maps.app.goo.gl/pfqqMncZRVGCbfno6" target="_blank">Ver en Google Maps →</a>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div>© 2025 Guido turbos todos los derechos reservados.</div>
+    </div>
+  </footer>
+
+  <script>
+    // Pequeño script para abrir WhatsApp desde botones si se requieren más interacciones
+    document.addEventListener('click', function(e){
+      if(e.target.matches('[data-ws]')){
+        window.open('https://api.whatsapp.com/send?phone=3103880330','_blank')
+      }
+    })
+  </script>
+</body>
+</html>

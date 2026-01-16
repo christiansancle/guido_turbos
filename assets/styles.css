@@ -1,0 +1,172 @@
+
+    :root {
+      --primary-blue: #2c3e50;
+      --accent-orange: #ff6600;
+      --muted: #666;
+      --dark: #111;
+      --bg-light: #fcfcfc;
+    }
+
+    * { box-sizing: border-box; }
+    
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      margin: 0;
+      color: var(--dark);
+      line-height: 1.6;
+      background-color: var(--bg-light);
+      scroll-behavior: smooth;
+    }
+
+    a { color: inherit; text-decoration: none; transition: 0.3s; }
+
+    header { 
+      background: var(--primary-blue); 
+      border-bottom: 3px solid var(--accent-orange); 
+      position: sticky; top: 0; z-index: 1000;
+      padding: 10px 0;
+    }
+
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+    .nav-wrapper { display: flex; align-items: center; justify-content: space-between; position: relative; }
+
+    .brand { display: flex; align-items: center; gap: 12px; z-index: 1001; }
+    .brand img { height: 60px; width: auto; object-fit: contain; }
+    .brand strong { color: #ffffff; font-size: 18px; text-transform: uppercase; display: block; line-height: 1; }
+    .brand-location { font-size: 12px; color: #cbd5e0; }
+
+
+    nav ul { display: flex; gap: 20px; list-style: none; margin: 0; padding: 0; }
+    nav ul li a { color: #ffffff; font-weight: 500; font-size: 15px; }
+    nav ul li a:hover { color: var(--accent-orange); }
+
+    .menu-toggle { display: none; background: none; border: none; color: white; font-size: 24px; cursor: pointer; }
+
+    .btn-whatsapp { 
+      background: #25d366; 
+      color: #fff !important; 
+      padding: 10px 20px; 
+      border-radius: 8px; 
+      font-weight: 600;
+      box-shadow: 0 4px 10px rgba(37,211,102,0.3);
+      text-align: center;
+    }
+
+    .hero { 
+      display: flex; gap: 40px; align-items: center; padding: 60px 0; 
+      background: linear-gradient(135deg, rgba(44, 62, 80, 0.05) 0%, rgba(255, 102, 0, 0.05) 100%);
+    }
+    .hero .left { flex: 1; }
+    .hero h1 { margin: 0; font-size: clamp(32px, 5vw, 48px); color: var(--primary-blue); line-height: 1.1; }
+    .hero p { color: var(--muted); margin: 20px 0; font-size: 18px; max-width: 500px; }
+    
+    .hero .cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 25px; }
+    .hero .cta a { flex: 1; min-width: 160px; padding: 14px 24px; border-radius: 8px; font-weight: 600; text-align: center; }
+    .hero .cta .primary { background: var(--primary-blue); color: #fff; }
+    .hero .cta .secondary { border: 2px solid var(--primary-blue); color: var(--primary-blue); }
+
+    .hero .right { width: 400px; flex-shrink: 0; }
+    .card { 
+      background: #fff; border-radius: 12px; 
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08); padding: 25px;
+      border-top: 4px solid var(--accent-orange);
+    }
+    .map-box {
+      width: 100%; height: 200px; border-radius: 8px;
+      margin-top: 15px; overflow: hidden; border: 1px solid #eee;
+    }
+
+    section { padding: 80px 0; }
+    section h2 { color: var(--primary-blue); text-align: center; font-size: clamp(24px, 4vw, 32px); margin-bottom: 40px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+    
+    .about-section { background: #fff; border-bottom: 1px solid #eee; }
+    .about-content { max-width: 800px; margin: 0 auto; text-align: center; }
+    .about-content p { font-size: 20px; color: var(--muted); font-style: italic; line-height: 1.8; }
+
+    .team-section { background: #f8fafc; }
+    .team-item { 
+      background: #fff; padding: 30px; border-radius: 12px; text-align: center;
+      border: 1px solid #e2e8f0; transition: 0.3s;
+    }
+    .team-item:hover { border-color: var(--accent-orange); transform: translateY(-5px); }
+    .team-item h4 { color: var(--primary-blue); margin: 15px 0 10px; font-size: 18px; text-transform: uppercase; }
+    .team-item p { font-size: 14px; color: var(--muted); }
+    .team-icon { font-size: 40px; }
+
+    .service { background: #fff; padding: 30px; border-radius: 12px; border: 1px solid #eee; }
+    .service h3 { margin-top: 0; color: var(--primary-blue); }
+
+    footer { background: var(--primary-blue); color: #fff; padding: 40px 0; }
+    footer .container { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 20px; align-items: center; }
+
+    @media (max-width: 992px) {
+      .hero { flex-direction: column; text-align: center; padding: 40px 20px; }
+      .hero .left { display: flex; flex-direction: column; align-items: center; }
+      .hero .right { width: 100%; max-width: 500px; }
+      .hero p { margin-left: auto; margin-right: auto; }
+    }
+
+    @media (max-width: 768px) {
+      .menu-toggle { display: block; }
+      
+      nav {
+        display: none; 
+        position: absolute; top: 100%; left: 0; width: 100%;
+        background: var(--primary-blue); padding: 20px;
+        border-bottom: 2px solid var(--accent-orange);
+      }
+      
+      nav.active { display: block; }
+      
+      nav ul { flex-direction: column; text-align: center; gap: 15px; }
+      
+      .nav-wrapper .btn-whatsapp { display: none; } 
+      .hero .cta a { width: 100%; }
+      
+      footer .container { flex-direction: column; text-align: center; }
+      footer div { text-align: center !important; }
+    }
+.whatsapp-float {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #25d366;
+  color: #fff;
+  border-radius: 50px;
+  padding: 10px 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+  z-index: 9999;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.whatsapp-float:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 28px rgba(0,0,0,0.35);
+}
+
+.whatsapp-float img {
+  width: 36px;
+  height: 36px;
+}
+
+.whatsapp-text {
+  white-space: nowrap;
+}
+
+@media (max-width: 600px) {
+  .whatsapp-text {
+    display: none;
+  }
+
+  .whatsapp-float {
+    border-radius: 50%;
+    padding: 12px;
+  }
+}
